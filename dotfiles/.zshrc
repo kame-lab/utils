@@ -4,6 +4,8 @@
 
 # PROMPT
 PROMPT="[%n@${HOST} %1~:%U%?%u]%(!.#.$) "
+# setopt PROMPT_SUBST ; PS1='[%F{green}%n@%m%f: %D{%Y-%m-%d %H:%M:%S}: %F{cyan}%1~%f%F{red}$(__git_ps1 "(%s)")%f:$?]%(!.#.$) '
+
 
 # PATH
 export PATH=$PATH:/usr/sbin:/sbin
